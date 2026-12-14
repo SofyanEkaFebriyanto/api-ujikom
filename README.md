@@ -67,3 +67,15 @@ Seeder menyediakan akun untuk tiga peran (password lihat di database/seeders/Use
 
 - Foto alat disimpan di backend/storage/app/public dan disajikan lewat bind mount di docker-compose.yaml, jadi perintah php artisan storage:link tidak diperlukan.
 - File .env, vendor, dan node_modules tidak ikut masuk repo.
+
+## Contributing
+
+Contributions are welcome — please read [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md). Questions and ideas: [GitHub Discussions](https://github.com/SofyanEkaFebriyanto/api-ujikom/discussions).
+
+## Security
+
+Please report vulnerabilities privately — see [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
